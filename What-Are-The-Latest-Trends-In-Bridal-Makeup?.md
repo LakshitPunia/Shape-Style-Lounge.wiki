@@ -12,4 +12,4 @@ The wedding season is around the corner and if you are about to get hitched then
 
 **Use Jewels In Your Hairdo:** Instead of just using flowers and garlands in your hair, you can tie your hair in a pretty bun and pin jewel studs on it. They amplify your look and you end up looking really pretty. In addition, it is something different from what is normally done.
 
-So, select the best [Bridal Makeup Artists in Hyderabad](https://shapesstylelounge.com/bridal-make-up- Hyderabad/) and have that look you have always dreamt of. We hope you found these useful.
+So, select the best [Bridal Makeup Artists in Hyderabad](https://shapesstylelounge.com/bridal-make-up-Hyderabad/) and have that look you have always dreamt of. We hope you found these useful.
